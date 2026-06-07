@@ -59,54 +59,9 @@
         Hatay ODTÜ Mezunları Derneği olarak katılım gösterdiğimiz, paydaşı olduğumuz veya temsil edildiğimiz dış organizasyonlar ve etkinlik paylaşımlarımız.
       </p>
       
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        
-        <!-- Etkinlik 1 -->
-        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100">
-          <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center">
-            [Etkinlik Görseli]
-          </div>
-          <div class="p-6">
-            <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">STK Buluşması</span>
-            <h3 class="text-xl font-bold text-gray-800 mb-2">Hatay Sivil Toplum Kuruluşları Zirvesi</h3>
-            <p class="text-gray-600 text-sm leading-relaxed mb-4">
-              Kentimizin yeniden yapılanma sürecinde STK'ların rolünün tartışıldığı zirveye dernek yönetimi olarak katılım gösterdik ve fikirlerimizi paylaştık.
-            </p>
-            <div class="text-xs text-gray-500 font-medium">Tarih: 20 Mayıs 2026</div>
-          </div>
-        </div>
-
-        <!-- Etkinlik 2 -->
-        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100">
-          <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center">
-            [Etkinlik Görseli]
-          </div>
-          <div class="p-6">
-            <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">Koordinasyon</span>
-            <h3 class="text-xl font-bold text-gray-800 mb-2">ODTÜ Mezunlar Konseyi Toplantısı</h3>
-            <p class="text-gray-600 text-sm leading-relaxed mb-4">
-              Türkiye genelindeki tüm ODTÜ mezun derneklerinin bir araya geldiği yıllık koordinasyon ve iş birliği toplantısında Hatay'ı başarıyla temsil ettik.
-            </p>
-            <div class="text-xs text-gray-500 font-medium">Tarih: 12 Nisan 2026</div>
-          </div>
-        </div>
-
-        <!-- Etkinlik 3 -->
-        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100">
-          <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center">
-            [Etkinlik Görseli]
-          </div>
-          <div class="p-6">
-            <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">Sosyal Sorumluluk</span>
-            <h3 class="text-xl font-bold text-gray-800 mb-2">Geleceğe Değer Gençlik Şenliği</h3>
-            <p class="text-gray-600 text-sm leading-relaxed mb-4">
-              Hatay yerelinde gençlerin gelişimini desteklemek amacıyla düzenlenen bölgesel kariyer günleri şenliğine standımızla katılım sağladık.
-            </p>
-            <div class="text-xs text-gray-500 font-medium">Tarih: 30 Mart 2026</div>
-          </div>
-        </div>
-
-      </div>
+      <!-- JavaScript'in kartları yükleyeceği boş alan -->
+      <div id="etkinlik-listesi" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      
     </div>
   </section>
 
@@ -117,12 +72,67 @@
     </div>
   </footer>
 
+  <!-- İçerik Yönetimi ve Dinamik Yükleme Scripti -->
   <script>
+    // Mobil Menü Açma/Kapama
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
 
     menuBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
+    });
+
+    /* 
+      İÇERİK VERİ TABANI (YENİ ETKİNLİK EKLEME ALANI)
+      Yeni bir etkinlik eklemek için aşağıdaki süslü parantezli {} bloklardan bir tane daha aşağıya eklemeniz yeterlidir.
+      Görsel eklemek isterseniz gorsel kısmına "klasör/dosya-adi.jpg" yazabilirsiniz. Boş bırakırsanız mavi renkli alan kalır.
+    */
+    const etkinlikler = [
+      {
+        kategori: "STK Buluşması",
+        baslik: "Hatay Sivil Toplum Kuruluşları Zirvesi",
+        aciklama: "Kentimizin yeniden yapılanma sürecinde STK'ların rolünün tartışıldığı zirveye dernek yönetimi olarak katılım gösterdik ve fikirlerimizi paylaştık.",
+        tarih: "20 Mayıs 2026",
+        gorsel: "" 
+      },
+      {
+        kategori: "Koordinasyon",
+        baslik: "ODTÜ Mezunlar Konseyi Toplantısı",
+        aciklama: "Türkiye genelindeki tüm ODTÜ mezun derneklerinin bir araya geldiği yıllık koordinasyon ve iş birliği toplantısında Hatay'ı başarıyla temsil ettik.",
+        tarih: "12 Nisan 2026",
+        gorsel: "" 
+      },
+      {
+        kategori: "Sosyal Sorumluluk",
+        baslik: "Geleceğe Değer Gençlik Şenliği",
+        aciklama: "Hatay yerelinde gençlerin gelişimini desteklemek amacıyla düzenlenen bölgesel kariyer günleri şenliğine standımızla katılım sağladık.",
+        tarih: "30 Mart 2026",
+        gorsel: "" 
+      }
+    ];
+
+    // Kartları ekrana basan fonksiyon
+    const listeKapsayici = document.getElementById('etkinlik-listesi');
+
+    etkinlikler.forEach(etkinlik => {
+      const kart = `
+        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100 flex flex-col justify-between">
+          <div>
+            <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center overflow-hidden">
+              ${etkinlik.gorsel ? `<img src="${etkinlik.gorsel}" class="w-full h-full object-cover" alt="${etkinlik.baslik}">` : '[Etkinlik Görseli]'}
+            </div>
+            <div class="p-6">
+              <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">${etkinlik.kategori}</span>
+              <h3 class="text-xl font-bold text-gray-800 mb-2">${etkinlik.baslik}</h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4">${etkinlik.aciklama}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <div class="text-xs text-gray-500 font-medium">Tarih: ${etkinlik.tarih}</div>
+          </div>
+        </div>
+      `;
+      listeKapsayici.innerHTML += kart;
     });
   </script>
 </body>
