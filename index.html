@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hatay ODTÜ Mezunları Derneği</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+  
+  <!-- Logo Bölümü -->
+  <section class="bg-blue-900 py-8">
+    <div class="container mx-auto px-4 flex justify-center">
+      <img src="hataylogo.png" alt="Hatay ODTÜ Mezunları Derneği Logo" class="h-48 md:h-72">
+    </div>
+  </section>
+
+  <!-- Navigasyon Menüsü -->
+  <header class="bg-blue-900 text-white py-4 sticky top-0 z-50">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <h1 class="text-xl md:text-2xl font-bold">Hatay ODTÜ Mezunları Derneği</h1>
+      
+      <button id="menu-btn" class="md:hidden block text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+      </button>
+
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6">
+          <li><a href="#anasayfa" class="hover:text-gray-300">Ana Sayfa</a></li>
+          <li><a href="#hakkimizda" class="hover:text-gray-300">Hakkımızda</a></li>
+          <li><a href="tuzuk.html" class="hover:text-gray-300">Tüzük</a></li>
+          <li><a href="#komisyonlar" class="hover:text-gray-300">Komisyonlarımız</a></li>
+          <li><a href="#etkinlikler" class="hover:text-gray-300">Etkinlikler</a></li>
+          <li><a href="#dis-katilim" class="hover:text-gray-300">Katıldığımız Etkinlikler</a></li>
+          <li><a href="#iletisim" class="hover:text-gray-300">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Mobil Menü -->
+    <div id="mobile-menu" class="hidden md:hidden bg-blue-800">
+      <ul class="flex flex-col items-center py-4">
+        <li><a href="#anasayfa" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">Ana Sayfa</a></li>
+        <li><a href="#hakkimizda" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">Hakkımızda</a></li>
+        <li><a href="tuzuk.html" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">Tüzük</a></li>
+        <li><a href="#komisyonlar" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">Komisyonlarımız</a></li>
+        <li><a href="#etkinlikler" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">Etkinlikler</a></li>
+        <li><a href="#dis-katilim" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">Katıldığımız Etkinlikler</a></li>
+        <li><a href="#iletisim" class="block py-2 px-4 hover:bg-blue-700 w-screen text-center">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Ana Sayfa / Kahraman Bölümü -->
+  <section id="anasayfa" class="bg-blue-800 text-white py-16">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-4xl font-bold mb-4">Hoş Geldiniz!</h2>
+      <p class="text-lg mb-6">Hatay ODTÜ Mezunları Derneği, ODTÜ mezunlarını bir araya getirerek sosyal, kültürel ve profesyonel etkinlikler düzenler.</p>
+      <a href="#iletisim" class="bg-yellow-500 text-black px-6 py-2 rounded hover:bg-yellow-600 font-semibold">Bize Katılın</a>
+    </div>
+  </section>
+
+  <!-- Önemli Duyuru / Genel Kurul -->
+  <section id="genel-kurul" class="bg-gray-200 py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Önemli Duyuru</h2>
+      
+      <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden border-t-8 border-blue-600">
+        <div class="p-8 md:p-12">
+          
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8">
+            <div>
+              <span class="bg-blue-100 text-blue-700 text-sm font-bold px-3 py-1 rounded-full uppercase tracking-wider">Resmi Çağrı</span>
+              <h3 class="text-4xl font-extrabold text-gray-800 mt-4">1. Olağan Genel Kurul Toplantısı</h3>
+            </div>
+          </div>
+
+          <div class="prose max-w-none text-gray-600 mb-8 text-lg leading-relaxed">
+            <p>
+              Değerli üyelerimiz, kuruluşumuzun ardından gerçekleştireceğimiz bu ilk ve tarihi genel kuruluzda; derneğimizin geleceğini birlikte şekillendirmek ve ilk resmi yönetim organlarımızı belirlemek üzere bir araya geliyoruz. Çoğunluk sağlanamaması durumunda ikinci toplantı detayları aşağıda belirtilmiştir.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <div class="bg-blue-50 border border-blue-100 p-6 rounded-lg relative">
+              <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">1. Toplantı</div>
+              <p class="text-2xl font-bold text-blue-800 mb-2">15 Mart 2026</p>
+              <p class="font-semibold text-gray-800 mb-1">⏰ Saat: 12.00 - 15.00</p>
+              <p class="text-gray-700 font-medium">📍 Konum:</p>
+              <p class="text-gray-600 text-sm">ODTÜ Mezunları Derneği<br>İşçi Blokları Mah. 1540.Sokak No:58, Ankara</p>
+              <p class="text-gray-800 font-bold mt-2">🚪 Salon: Koçumbeli Salonu</p>
+            </div>
+
+            <div class="bg-gray-50 border border-gray-200 p-6 rounded-lg relative">
+              <div class="absolute top-0 right-0 bg-gray-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">2. Toplantı (Çoğunluk Sağlanamazsa)</div>
+              <p class="text-2xl font-bold text-gray-700 mb-2">5 Nisan 2026</p>
+              <p class="font-semibold text-gray-800 mb-1">⏰ Saat: 10.00 - 13.00</p>
+              <p class="text-gray-700 font-medium">📍 Konum:</p>
+              <p class="text-gray-600 text-sm">ODTÜ Mezunları Derneği<br>İşçi Blokları Mah. 1540.Sokak No:58, Ankara</p>
+              <p class="text-gray-800 font-bold mt-2">🚪 Salon: Eymir Salonu</p>
+            </div>
+          </div>
+
+          <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm mb-6">
+            <h4 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+              <span class="text-2xl mr-2">📋</span> Toplantı Programı (Gündem)
+            </h4>
+            <ol class="list-decimal list-inside text-gray-700 space-y-3 marker:text-blue-600 marker:font-bold">
+              <li>Açılış, yoklama, saygı duruşu ve İstiklal Marşı</li>
+              <li>Genel Kurul Divan Heyetinin (Başkan, Başkan Vekili ve Yazman) seçimi ve toplantı tutanaklarını imzalama yetkisi verilmesi</li>
+              <li><strong>Kurucu Yönetim Kurulu</strong> tarafından yapılan kuruluş çalışmalarının ve faaliyetlerin aktarılması</li>
+              <li>Kurucu Yönetim Kurulunun ibrası (aklanması)</li>
+              <li>Gelecek dönem çalışma programı ve tahmini bütçesinin görüşülerek onaylanması</li>
+              <li>Dernek zorunlu organlarının seçimi (Yönetim Kurulu ve Denetim Kurulu asil ve yedek üyelerinin gizli oy ile seçilmesi)</li>
+              <li>Dilek, temenniler ve kapanış</li>
+            </ol>
+          </div>
+
+          <div class="flex justify-center mt-8">
+            <a href="index.html#iletisim" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 shadow-md">
+              İletişime Geç / Soru Sor
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- YENİ BÖLÜM: Komisyonlarımız -->
+  <section id="komisyonlar" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">Komisyonlarımız</h2>
+      <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12"> Derneğimiz çatısı altında, mezunlarımıza destek olmak ve toplumsal fayda sağlamak amacıyla oluşturulan çalışma gruplarımız. </p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Kariyer Planlama Komisyonu -->
+        <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition">
+          <div class="text-blue-900 text-3xl mb-4">🚀</div>
+          <h3 class="text-2xl font-bold text-blue-900 mb-2">Kariyer Planlama Komisyonu</h3>
+          <p class="text-gray-600 leading-relaxed">
+            Genç mezunlarımızın ve öğrencilerimizin kariyer basamaklarını daha sağlam tırmanmaları için mentorluk programları, mülakat simülasyonları ve sektörel networking etkinlikleri düzenliyoruz.
+          </p>
+        </div>
+
+        <!-- Burs Komisyonu -->
+        <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition">
+          <div class="text-blue-900 text-3xl mb-4">🎓</div>
+          <h3 class="text-2xl font-bold text-blue-900 mb-2">Burs Komisyonu</h3>
+          <p class="text-gray-600 leading-relaxed">
+            İhtiyacı olan başarılı ODTÜ öğrencilerine eğitim hayatları boyunca destek olmak amacıyla burs fonları yaratıyor, kriterlerin belirlenmesi ve adil bir şekilde dağıtılması süreçlerini yönetiyoruz.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEVCUT BÖLÜM: Kendi Etkinlikleriniz (Placeholder olarak korundu) -->
+  <section id="etkinlikler" class="py-16 bg-gray-50 border-t border-b border-gray-200">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4 text-gray-800">Etkinliklerimiz</h2>
+      <p class="text-gray-600 max-w-xl mx-auto">Derneğimiz tarafından organize edilen güncel iç etkinlikler, sosyal buluşmalar ve paneller çok yakında burada listelenecektir.</p>
+    </div>
+  </section>
+
+  <!-- YENİ BÖLÜM: Katılım Gösterdiğimiz Dış Etkinlikler -->
+  <section id="dis-katilim" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">Katıldığımız Etkinlikler</h2>
+      <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12"> Hatay ODTÜ Mezunları Derneği olarak paydaşı olduğumuz, katılım gösterdiğimiz veya temsil edildiğimiz dış organizasyonlar ve etkinlik paylaşımları. </p>
+      
+      <!-- Örnek Etkinlik Kartları (Gelecekte burayı çoğaltabilirsiniz) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Örnek Etkinlik 1 -->
+        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100">
+          <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center">
+            [Etkinlik Görseli / Fotoğraf]
+          </div>
+          <div class="p-6">
+            <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">STK Buluşması</span>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Hatay Sivil Toplum Kuruluşları Zirvesi</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Kentimizin yeniden yapılanma sürecinde STK'ların rolünün tartışıldığı zirveye dernek yönetimi olarak katılım gösterdik ve fikirlerimizi paylaştık.
+            </p>
+            <div class="text-xs text-gray-500 font-medium">📅 20 Mayıs 2026</div>
+          </div>
+        </div>
+
+        <!-- Örnek Etkinlik 2 -->
+        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100">
+          <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center">
+            [Etkinlik Görseli / Fotoğraf]
+          </div>
+          <div class="p-6">
+            <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">Eğitim</span>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">ODTÜ Mezunlar Konseyi Toplantısı</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Türkiye genelindeki tüm ODTÜ mezun derneklerinin bir araya geldiği yıllık koordinasyon ve iş birliği toplantısında Hatay'ı temsil ettik.
+            </p>
+            <div class="text-xs text-gray-500 font-medium">📅 12 Nisan 2026</div>
+          </div>
+        </div>
+
+        <!-- Örnek Etkinlik 3 -->
+        <div class="bg-gray-50 rounded-lg overflow-hidden shadow border border-gray-100">
+          <div class="h-48 bg-blue-900 flex items-center justify-center text-white text-sm font-semibold p-4 text-center">
+            [Etkinlik Görseli / Fotoğraf]
+          </div>
+          <div class="p-6">
+            <span class="text-sm text-blue-600 font-semibold uppercase tracking-wider block mb-1">Sosyal Sorumluluk</span>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Geleceğe Değer Gençlik Şenliği</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Hatay yerelinde gençlerin gelişimini desteklemek amacıyla düzenlenen bölgesel kariyer günleri şenliğine stant ile katılım sağladık.
+            </p>
+            <div class="text-xs text-gray-500 font-medium">📅 30 Mart 2026</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim Bölümü -->
+  <section id="iletisim" class="py-16 bg-gray-50 border-t border-gray-200">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">İletişim</h2>
+      <div class="flex flex-col md:flex-row justify-center items-start gap-8">
+        <div class="w-full md:w-1/2 text-center md:text-left">
+          <p class="text-lg text-gray-700 mb-4">Bizimle iletişime geçmek için aşağıdaki bilgileri kullanabilirsiniz:</p>
+          <p class="text-gray-600">E-posta: dernek@hatayodtumd.org</p>
+          <p class="text-gray-600">Telefon: +90 555 123 45 67</p>
+          <p class="text-gray-600">Adres: Gümüşgöze Mahallesi Yayla1 Sokak No:8/3, Defne, Hatay, Türkiye 31000</p>
+        </div>
+        <div class="w-full md:w-1/2">
+          <div class="bg-white p-6 rounded-lg shadow border border-gray-100">
+            <h3 class="text-xl font-semibold mb-4">Bize Yazın</h3>
+            <form action="https://formspree.io/f/mzzaojbg" method="POST">
+              <input type="text" name="name" placeholder="Adınız" class="w-full p-2 mb-4 border rounded focus:outline-none focus:ring-2 focus:ring-blue-600" required>
+              <input type="email" name="email" placeholder="E-posta" class="w-full p-2 mb-4 border rounded focus:outline-none focus:ring-2 focus:ring-blue-600" required>
+              <textarea name="message" placeholder="Mesajınız" class="w-full p-2 mb-4 border rounded h-32 focus:outline-none focus:ring-2 focus:ring-blue-600" required></textarea>
+              <button type="submit" class="bg-blue-900 text-white px-6 py-2 rounded hover:bg-blue-800 transition">Gönder</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="bg-blue-900 text-white py-4">
+    <div class="container mx-auto px-4 text-center">
+      <p>&copy; 2026 Hatay ODTÜ Mezunları Derneği. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Kodları -->
+  <script>
+    // Linklere tıklandığında yumuşak kaydırma (Smooth scroll) efekti
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if(targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if(targetElement) {
+          e.preventDefault();
+          targetElement.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Mobil Menü Açma / Kapama Mekanizması
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Mobil menüdeki linklerden birine tıklanınca menüyü otomatik kapatır
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+    });
+  </script>
+</body>
+</html>
